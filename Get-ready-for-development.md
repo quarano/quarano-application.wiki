@@ -1,5 +1,6 @@
-# Setting up you ID
+# Setting up your IDE
 ## Frontend:
+_todo_
 
 ## Backend:
 Use whatever IDE you like, but please make sure you .. 
@@ -45,10 +46,10 @@ The project does also contain a docker file for a postgres DB, which you can use
 9. define a password: quarano
 10. create databse: createdb -O quarano-app quarano
 11. create a local property file called "application-local.properties" in <PROJECT-ROOT>/backend/src/main/resources/
-12` File content
-spring.datasource.url=jdbc:postgresql://<IP-of-your-postgres-DB>:5432/quarano
-spring.datasource.username=quarano-app
-spring.datasource.password=quarano
+12. File content:
+`spring.datasource.url=jdbc:postgresql://<IP-of-your-postgres-DB>:5432/quarano`
+`spring.datasource.username=quarano-app`
+`spring.datasource.password=quarano`
 
 # The SQL dialect makes Hibernate generate better SQL for the chosen database
 spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialect`
