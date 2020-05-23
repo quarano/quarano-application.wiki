@@ -6,8 +6,7 @@ _todo_
 Use whatever IDE you like, but please make sure you .. 
 1. use the right file-encoding : UTF-8
 2. insert spaces for tabs
-3. use our code-formatter: https://github.com/quarano/quarano-application/blob/develop/infrastructure/eclipse-code-formatter.xml
-
+3. use our [code formatter](https://github.com/quarano/quarano-application/blob/develop/infrastructure/eclipse-code-formatter.xml)
 
 # Setting up the application
 * make sure git is installed :-)
