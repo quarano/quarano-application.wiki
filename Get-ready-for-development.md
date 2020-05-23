@@ -47,12 +47,10 @@ The project does also contain a docker file for a postgres DB, which you can use
 10. create databse: createdb -O quarano-app quarano
 11. create a local property file called "application-local.properties" in <PROJECT-ROOT>/backend/src/main/resources/
 12. File content:
-`spring.datasource.url=jdbc:postgresql://<IP-of-your-postgres-DB>:5432/quarano`
-`spring.datasource.username=quarano-app`
-`spring.datasource.password=quarano`
-
-# The SQL dialect makes Hibernate generate better SQL for the chosen database
-spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialect`
+> `spring.datasource.url=jdbc:postgresql://<IP-of-your-postgres-DB>:5432/quarano`
+> `spring.datasource.username=quarano-app`
+> `spring.datasource.password=quarano`
+> `spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialect``
 
 13. in you shell go to <project-root>/backend directory
 5. run `mvn spring-boot:run`
