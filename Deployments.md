@@ -22,8 +22,8 @@ Frontend and backend need to be deployed separately:
 ### Backend
 1. go to the /backend directory of the repo
 1. `mvn clean package`
-1. `CF login` (maybe not needed if you are already logged in)
-1. `CF push quarano-backend-dev -f ../manifest-evoila.yml`
+1. `cf login -a https://api.cf.evoila.io --sso` (maybe not needed if you are already logged in)
+1. `CF push quarano-backend -f ../manifest-evoila.yml`
 
 ### Frontend
 1. go to the /frontend directory of the repo
