@@ -30,7 +30,7 @@ Frontend and backend need to be deployed separately:
 1. `npm install`
 1. `npm run build-prod-evoila`
 1. `npm run prepare-deployment-evoila`
-1. `CF login` (maybe not needed if you are already logged in)
+1. `cf login -a https://api.cf.evoila.io --sso` (maybe not needed if you are already logged in)
 1. `CF push quarano-frontend-dev -f ../manifest-evoila.yml`
 
 
