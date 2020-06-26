@@ -37,7 +37,7 @@ The project does also contain a docker file for a postgres DB, which you can use
 2. open command shell an go to the project's <project-root>/backend directory
 3. run `docker-compose up`
 4. open another command shell
-5. get your container ID: `docker sp`
+5. get your container ID: `docker ps`
 6. start the container: `docker exec -it <CONTAINER-ID> bash`
 7. Execute Postgres as root: `su - postgres`
 8. create a user for your DB: `createuser --interactive --pwprompt -s quarano-app`
