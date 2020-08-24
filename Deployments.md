@@ -24,7 +24,7 @@ Frontend and backend need to be deployed separately:
 1. `mvn clean package`
 1. `cf login -a https://api.otc.quarano.xyz` (maybe not needed, if you are already logged in)
 1. Choose target department in space selection (e.g. mannheim)
-1. `CF push quarano-backend -f ../manifest-otc.yml`
+1. `CF push quarano-mannheim-backend -f ../manifest-otc.yml`
 
 ### Frontend
 1. go to the /frontend directory of the repo
@@ -33,6 +33,6 @@ Frontend and backend need to be deployed separately:
 1. `npm run prepare-deployment-otc`
 1. `cf login -a https://api.otc.quarano.xyz` (maybe not needed, if you are already logged in)
 1. Choose target department in space selection (e.g. mannheim)
-1. `CF push quarano-frontend -f ../manifest-otc.yml`
+1. `CF push quarano-mannheim-frontend -f ../manifest-otc.yml`
 
 
