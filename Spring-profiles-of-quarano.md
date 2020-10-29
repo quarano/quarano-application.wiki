@@ -16,7 +16,7 @@ You can combine profiles to achieve a specific set of features. For example if y
 -Dspring.profiles.active= = prod, local   
 
 which leads to the following behaviour:
-* application will use your local property file to choose the DB instance
+* application will use your `application-local.properties` to choose the DB instance
 * tables will NOT be dropped on startup
 * flyway will update the DB structure based on the migration sets of the application
 * no test data will be generated
