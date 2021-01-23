@@ -1,0 +1,27 @@
+# Person
+
+* Quarano class: `TrackedPerson`
+* Sormas class: `PersonDto`
+* Sormas endpoint: `/persons/`
+
+
+[width="100%",options="header"]
+|====================
+| Quarano       | Sormas      | mandatory | to be determined
+| sormasId | uuid | x | x 
+| metadata.created | creationDate | |
+| metadata.lastModified | changeDate | x |
+| firstName | firstName | x | 
+| lastName | lastName | x | 
+| dateOfBirth | 
+birthdateDD +
+birthdateMM +
+birthdateYYYY| |
+| email | emailAddress | |
+| phone | phone | |
+| address.city | address.city | |
+| address.zipCode | address.postalCode | |
+| address.street | address.street | |
+| address.houseNumber |  address.houseNumber | |
+| id | externalId | |
+|====================
